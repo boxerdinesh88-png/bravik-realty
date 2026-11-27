@@ -37,7 +37,7 @@
   </div>
 </header>
 <main>
-<section class="hero page-hero" style="background-image:url('images/blank-building.svg')">
+<section class="hero page-hero" style="background-image:url('images/vile-parle-east.jpg')">
   <div class="container">
     <span class="crumb">Home / Upcoming</span>
     <h1>New Project <em>Upcoming</em> in Vile Parle East</h1>
@@ -48,8 +48,8 @@
 <section class="section">
   <div class="container split">
     <div class="frame reveal">
-      <!-- Replace images/blank-building.svg with the project photo when it is ready -->
-      <img src="images/blank-building.svg" alt="Vile Parle East project, building photo coming soon">
+      <!-- Representative image: replace images/vile-parle-east.jpg with the real project photo when ready -->
+      <img src="images/vile-parle-east.jpg" alt="Vile Parle East project"><span class="rep">Representative image</span>
     </div>
     <div class="reveal">
       <span class="eyebrow">Coming Soon</span>
@@ -93,8 +93,30 @@
         <div><label for="u-name">Name</label><input id="u-name" name="Name" required autocomplete="name"></div>
         <div><label for="u-phone">Mobile</label><input id="u-phone" name="Mobile" type="tel" required pattern="[0-9+ ]{10,15}" autocomplete="tel"></div>
       </div>
-      <div><label for="u-type">Interested in</label>
-        <select id="u-type" name="Interested in"><option>1 BHK</option><option>2 BHK</option><option>3 BHK</option><option>Commercial / Shop</option><option>Not sure yet</option></select></div>
+      <div class="row">
+        <div><label for="u-email">Email</label><input id="u-email" name="Email" type="email" autocomplete="email"></div>
+        <div><label for="u-city">Current location / city</label><input id="u-city" name="Current location" autocomplete="address-level2"></div>
+      </div>
+      <div class="row">
+        <div><label for="u-type">Interested in</label>
+          <select id="u-type" name="Interested in"><option>1 BHK</option><option>2 BHK</option><option>3 BHK</option><option>4 BHK / Penthouse</option><option>Commercial / Shop</option><option>Not sure yet</option></select></div>
+        <div><label for="u-budget">Budget</label>
+          <select id="u-budget" name="Budget"><option>Under &#8377;1 Cr</option><option>&#8377;1 &ndash; 2 Cr</option><option>&#8377;2 &ndash; 3 Cr</option><option>&#8377;3 &ndash; 5 Cr</option><option>Above &#8377;5 Cr</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="u-purpose">Purpose</label>
+          <select id="u-purpose" name="Purpose"><option>Self use</option><option>Investment</option><option>Both</option></select></div>
+        <div><label for="u-when">Planning to buy</label>
+          <select id="u-when" name="Planning to buy"><option>Immediately</option><option>Within 3 months</option><option>3 &ndash; 6 months</option><option>6 &ndash; 12 months</option><option>Just exploring</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="u-loan">Home loan needed?</label>
+          <select id="u-loan" name="Home loan needed"><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+        <div><label for="u-time">Best time to call</label>
+          <select id="u-time" name="Best time to call"><option>Morning (10am &ndash; 1pm)</option><option>Afternoon (1pm &ndash; 5pm)</option><option>Evening (5pm &ndash; 8pm)</option></select></div>
+      </div>
+      <label class="check"><input type="checkbox" name="Site visit" value="Yes, wants a site visit / office meeting"> I would like a site visit / office meeting</label>
+      <div><label for="u-msg">Message (optional)</label><textarea id="u-msg" name="Message" rows="3"></textarea></div>
       <button class="btn btn-gold" type="submit">Register on WhatsApp</button>
       <p class="note">Submitting opens WhatsApp with your details filled in.</p>
     </form>

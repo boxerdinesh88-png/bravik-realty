@@ -220,3 +220,9 @@ header.site.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .leader-card img{transition:transform .6s}
 .leader-card:hover img{transform:scale(1.04)}
 @media (prefers-reduced-motion:reduce){.hero::after,.hero .container>*,.btn-gold,.wa{animation:none}}
+.rep{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:10px;letter-spacing:1px;padding:3px 8px;z-index:1}
+.frame .rep{right:10px;bottom:10px}
+.feature .img{position:relative}
+.form .check{display:flex;gap:10px;align-items:center;text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);cursor:pointer}
+.form .check input{width:18px;height:18px;accent-color:var(--maroon)}
+.frame img{max-height:620px}

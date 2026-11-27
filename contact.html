@@ -61,6 +61,17 @@
           <div><label for="c-name">Name</label><input id="c-name" name="Name" required autocomplete="name"></div>
           <div><label for="c-phone">Mobile</label><input id="c-phone" name="Mobile" type="tel" required pattern="[0-9+ ]{10,15}" autocomplete="tel"></div>
         </div>
+        <div class="row">
+          <div><label for="c-email">Email</label><input id="c-email" name="Email" type="email" autocomplete="email"></div>
+          <div><label for="c-budget">Budget</label>
+            <select id="c-budget" name="Budget"><option>Under &#8377;1 Cr</option><option>&#8377;1 &ndash; 2 Cr</option><option>&#8377;2 &ndash; 3 Cr</option><option>&#8377;3 &ndash; 5 Cr</option><option>Above &#8377;5 Cr</option></select></div>
+        </div>
+        <div class="row">
+          <div><label for="c-type">Interested in</label>
+            <select id="c-type" name="Interested in"><option>1 BHK</option><option>2 BHK</option><option>3 BHK</option><option>4 BHK / Penthouse</option><option>Commercial / Shop</option><option>Not sure yet</option></select></div>
+          <div><label for="c-time">Best time to call</label>
+            <select id="c-time" name="Best time to call"><option>Morning (10am &ndash; 1pm)</option><option>Afternoon (1pm &ndash; 5pm)</option><option>Evening (5pm &ndash; 8pm)</option></select></div>
+        </div>
         <div><label for="c-project">Project</label>
           <select id="c-project" name="Project"><option>Vile Parle East (Upcoming)</option><option>General enquiry</option><option>Channel partner / Business associate</option></select></div>
         <div><label for="c-msg">Message</label><textarea id="c-msg" name="Message" rows="4"></textarea></div>
