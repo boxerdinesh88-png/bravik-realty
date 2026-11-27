@@ -34,3 +34,22 @@ document.querySelectorAll('form.enquiry').forEach(form => form.addEventListener(
 }));
 
 document.querySelectorAll('.year').forEach(el => el.textContent = new Date().getFullYear());
+
+// header shadow once the page scrolls
+const header = document.querySelector('header.site');
+addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 10), { passive: true });
+
+// count numbers up when the stats come into view
+const counter = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  counter.unobserve(e.target);
+  const el = e.target, end = +el.dataset.count, suffix = el.dataset.suffix || '', t0 = performance.now();
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const step = now => {
+    const p = Math.min((now - t0) / 1800, 1), eased = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(end * eased).toLocaleString('en-IN') + suffix;
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}), { threshold: .5 });
+document.querySelectorAll('[data-count]').forEach(el => counter.observe(el));
